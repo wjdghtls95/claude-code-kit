@@ -41,6 +41,12 @@
       "source": "./plugins/lookup",
       "description": "Look things up properly: code that fits your installed library version, information from primary sources with dates, sources and what was not confirmed.",
       "category": "productivity"
+    },
+    {
+      "name": "read-doc",
+      "source": "./plugins/read-doc",
+      "description": "Hand over a plan, meeting notes, quote, contract, report or request and get the key points with their locations in the text, and the to-dos.",
+      "category": "productivity"
     }
   ]
 }
