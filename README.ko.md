@@ -20,6 +20,7 @@
 | `git-workflow` | git 전달 과정: ship(커밋, 푸시, PR), land(머지와 정리), 브랜치 점검, 안전한 git 규칙, 기본 규칙 | [README](plugins/git-workflow/README.ko.md) |
 | `session-handoff` | 진행 기록 파일로 작업을 다음 세션에 넘깁니다: 마무리, 이어서 시작, 다음 할 일 확인 | [README](plugins/session-handoff/README.ko.md) |
 | `lookup` | 작업 중 검색을 제대로: 내 프로젝트에 설치된 버전에 맞는 코드, 날짜를 확인한 1차 자료의 정보, Claude가 실제로 쓰게 하는 알림 포함 | [README](plugins/lookup/README.ko.md) |
+| `read-doc` | 문서를 주면 핵심(문서 속 위치와 함께)과 할 일을 먼저 알려 줍니다: 기획서, 회의록, 견적서, 계약서, 보고서, 요청 | [README](plugins/read-doc/README.ko.md) |
 | `decision-log` | 결정, 열린 토픽, 미룬 작업, 교훈이 사라지지 않게 합니다: 토픽 추적, 고도화 목록, 패턴 수집, 결정 조회 | [README](plugins/decision-log/README.ko.md) |
 
 플러그인은 하나씩 추가됩니다.
@@ -54,6 +55,7 @@ claude plugin validate ./plugins/code-review --strict
 claude plugin validate ./plugins/git-workflow --strict
 claude plugin validate ./plugins/session-handoff --strict
 claude plugin validate ./plugins/lookup --strict
+claude plugin validate ./plugins/read-doc --strict
 ```
 
 ## 보안

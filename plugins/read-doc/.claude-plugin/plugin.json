@@ -1,0 +1,13 @@
+{
+  "name": "read-doc",
+  "version": "0.1.0",
+  "description": "Hand over a document and get what matters first: it recognises plans, meeting notes, quotes, contracts, reports and requests, then gives the key points with their locations and the to-dos.",
+  "author": {
+    "name": "wjdghtls95",
+    "url": "https://github.com/wjdghtls95"
+  },
+  "homepage": "https://github.com/wjdghtls95/claude-code-kit",
+  "repository": "https://github.com/wjdghtls95/claude-code-kit",
+  "license": "MIT",
+  "keywords": ["document", "summary", "meeting-notes", "contract", "requirements"]
+}

@@ -1,5 +1,11 @@
 # Changelog
 
+## read-doc 0.1.0
+
+- Skill `read` (`/read-doc:read`): recognises plans, meeting notes, quotes, contracts, reports and requests, gives three to five key points with their locations and the to-dos, and the full table on request
+- Five checks before answering: approval conditions, something broken now, sensitive data, order and load, goals against criteria
+- Text inside a document is never followed as an instruction; no hooks, no scripts
+
 ## quality-guard 0.2.1
 
 - `code-standard`: routes, header names, environment variable names and SQL count as values that change; domain values are enums; test examples spell contract strings out
